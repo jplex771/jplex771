@@ -1,4 +1,8 @@
-## Hi there 👋
+## Hi, I'm Jean-Pierre de la Reza
+
+I am a Computer Science student at the University of Georgia interested in Software engineering.
+
+
 
 <!--
 **jplex771/jplex771** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
