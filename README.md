@@ -1,6 +1,17 @@
 ## Hi, I'm Jean-Pierre de la Reza
 
-I am a Computer Science student at the University of Georgia interested in Software engineering.
+I am a Computer Science student at the University of Georgia interested in Software engineering, cybersecurity, and information technology.
+
+Currently seeking Summer 2027 internship opportunities.
+
+#### Technical
+Languages
+
+`Java` `C` `JavaScript` `TypeScript` `HTML` `CSS`
+
+Frameworks & Technologies
+
+`React` `Next.js` `Spring Boot` `MongoDB` `Tailwind CSS` `Git`
 
 
 
