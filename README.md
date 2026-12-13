@@ -13,6 +13,15 @@ Frameworks & Technologies
 
 `React` `Next.js` `Spring Boot` `MongoDB` `Tailwind CSS` `Git`
 
+<hr>
+
+#### Featured Projects
+
+### Cinema E-Booking Website
+Full-stack cinema booking application featuring REST APIs, email verification, seat locking, and personalizing AI movie recommendations
+
+### DawgConnect
+Collaborative platform for class-specific discussions and academic resource sharing.
 
 
 <!--
